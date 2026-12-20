@@ -1,5 +1,8 @@
 ## This is Max
 
-- 🔭 I regularly write articles on [maltese.app](https://maltese.app)
-- 💬 Ask me about full-stack development
-- 📫 How to reach me: [contact@maltese.app](contact@maltese.app)
+- My personal blog: [maltese.app](https://maltese.app)
+- My Email: [contact@maltese.app](mailto:contact@maltese.app)
+
+## Programming Languages & Frameworks
+
+![skills](https://skillicons.dev/icons?i=java,go,rust,typescript,python,kotlin,spring,react,vue,nuxt,next&theme=light)
